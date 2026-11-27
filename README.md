@@ -36,6 +36,14 @@
 4. **溯源归藏**：「先于X／万物之宗」＝0→2 溯源归藏模式。
 5. **以敛得枢**：「受国之垢／后其身」＝以敛得枢 0→1。
 
+## 安装（PyPI）
+
+```bash
+pip install taixuan-semantic-base
+```
+
+安装后即得 MCP 服务壳命令行入口 `taixuan-semantic-base`（STDIO 传输）。已收录于官方 MCP Registry：`io.github.tanbopiao/taixuan-semantic-base`。也可直接从源码运行（见下文）。
+
 ## 快速开始
 
 ```python
