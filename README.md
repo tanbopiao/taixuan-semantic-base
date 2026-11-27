@@ -1,6 +1,8 @@
 # 太玄语义转译基座（Taixuan Semantic Base）
 
 把中文语义编码为三态符号、按固定裁决表耦合判定的可复用底座，附 MCP 服务壳。纯标准库，Python >= 3.10。
+<!-- mcp-name: io.github.tanbopiao/taixuan-semantic-base -->
+
 
 ## 这套东西是什么
 
