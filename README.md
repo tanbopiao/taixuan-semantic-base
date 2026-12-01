@@ -106,4 +106,4 @@ python3 tests/test_base.py
 
 ## 许可证
 
-MIT — 见 [LICENSE](LICENSE)。
+Dual-licensed: AGPL-3.0 (default) or a commercial license for closed-source use — see [DUAL-LICENSE.md](DUAL-LICENSE.md).
