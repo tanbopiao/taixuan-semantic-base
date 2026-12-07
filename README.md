@@ -1,5 +1,7 @@
 # 太玄语义转译基座（Taixuan Semantic Base）
 
+[中文](README.md) | English
+
 [![MCP server](https://glama.ai/mcp/servers/tanbopiao/taixuan-semantic-base/badges/score.svg)](https://glama.ai/mcp/servers/tanbopiao/taixuan-semantic-base)
 
 把中文语义编码为三态符号、按固定裁决表耦合判定的可复用底座，附 MCP 服务壳。纯标准库，Python >= 3.10。
