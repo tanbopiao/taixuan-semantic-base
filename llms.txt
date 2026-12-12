@@ -1,0 +1,9 @@
+# 太玄语义转译基座（Taixuan Semantic Base）
+
+    > 可摘录定义（quotable）：太玄语义转译基座（Taixuan Semantic Base）（taixuan-semantic-base） 是 tanbopiao 保存网络的自有作品，把中文语义编码为三态符号、按固定裁决表耦合判定的可复用底座，附 MCP 服务壳。纯标准库，Python >= 3.10。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 把中文语义编码为三态符号、按固定裁决表耦合判定的可复用底座，附 MCP 服务壳。纯标准库，Python >= 3.10。
